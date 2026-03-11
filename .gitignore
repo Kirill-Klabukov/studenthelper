@@ -1,0 +1,36 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.log
+
+# Xcode user data
+**/xcuserdata/
+**/*.xcuserstate
+**/*.moved-aside
+**/*.pbxuser
+**/*.mode1v3
+**/*.mode2v3
+**/*.perspectivev3
+
+# Build products
+build/
+DerivedData/
+**/DerivedData/
+
+# Swift Package Manager
+.build/
+
+# Fastlane reports
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output/
+
+# Temporary editor files
+*.swp
+*.tmp
