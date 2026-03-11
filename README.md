@@ -1,8 +1,17 @@
 # Student Helper
 
-Student Helper is a modern iOS lecture companion built with SwiftUI. It helps students record lectures, generate transcripts, create AI-powered study material, and review the content in a clean study workflow.
+[![Platform](https://img.shields.io/badge/platform-iOS-blue.svg)](https://developer.apple.com/ios/)
+[![Swift](https://img.shields.io/badge/Swift-5.9%2B-F05138.svg)](https://swift.org)
+[![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-0A84FF.svg)](https://developer.apple.com/xcode/swiftui/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-The product UI is branded as LectureMind inside the app.
+Student Helper is a modern iOS lecture companion for recording lectures, generating transcripts, creating AI-powered study material, and reviewing the content in a focused academic workflow.
+
+The app UI is branded as LectureMind inside the product.
+
+## Why This Project
+
+Students often record lectures, but raw audio is hard to revisit efficiently. Student Helper turns a lecture into structured study material: transcript blocks, summaries, key concepts, exam-style questions, and flashcards.
 
 ## Overview
 
@@ -14,7 +23,16 @@ Student Helper is designed around a simple flow:
 4. Run AI analysis to produce study notes.
 5. Review the transcript, summary, report, and flashcards.
 
-The project uses SwiftUI for the interface, MVVM for state management, and a lightweight service container for dependency wiring.
+The project uses SwiftUI for the interface, MVVM for state management, and a lightweight dependency container for service wiring.
+
+## Demo Flow
+
+- Record a lecture
+- Save it into the local lecture library
+- Generate a transcript
+- Run AI-powered analysis
+- Review the transcript, summary, report, and flashcards
+- Export notes for external use
 
 ## Highlights
 
@@ -48,7 +66,7 @@ The project supports two layers of intelligence.
   - `qwen/qwen-2.5-7b-instruct:free`
 - Local fallback: heuristic analysis and local summary generation when no API key is available
 
-## Screens
+## Product Areas
 
 - Lecture list
 - Recording screen
@@ -108,6 +126,16 @@ studenthelper/
 2. Select the `studenthelper` scheme.
 3. Run on an iOS Simulator or connected device.
 
+## Repository Standards
+
+This repository is set up to be GitHub-friendly:
+
+- Clean English project documentation
+- MIT license included
+- Xcode and macOS artifacts ignored via `.gitignore`
+- No hardcoded OpenRouter API key in tracked source
+- Issue and pull request templates for consistent collaboration
+
 ## AI Configuration
 
 The app no longer stores API keys in source code.
@@ -158,30 +186,6 @@ Make sure the corresponding usage descriptions are configured in the target sett
 - Added local fallback behavior when AI services are unavailable
 - Refined the UI to a more consistent, production-style visual system
 
-## Repository Hygiene
-
-This project is prepared for GitHub with:
-
-- A root `.gitignore` for Xcode, Swift, and macOS files
-- No hardcoded AI API key in tracked source files
-- Cleaner project-level documentation in English
-
-## Suggested First Commit Scope
-
-Recommended files for the initial public repository:
-
-- App source code
-- Xcode project files
-- Root README
-- Root `.gitignore`
-
-Do not commit:
-
-- `xcuserdata`
-- DerivedData
-- `.DS_Store`
-- Private environment or secrets files
-
 ## Build Status
 
 The project was validated locally with `xcodebuild`, and the latest verification completed successfully.
@@ -193,6 +197,14 @@ The project was validated locally with `xcodebuild`, and the latest verification
 - Add tests for repository and processing flows
 - Add screenshots for GitHub presentation
 
+## Contributing
+
+Issues and pull requests are welcome. For changes that affect architecture, product direction, or AI provider behavior, open an issue first so the scope is clear before implementation.
+
+## Security
+
+If you find a security issue, do not publish secrets or exploit details in a public issue. Follow the guidance in `.github/SECURITY.md`.
+
 ## License
 
-No license file is currently included. Add one before publishing publicly if you want to define reuse rights.
+Released under the MIT License. See [LICENSE](LICENSE).
